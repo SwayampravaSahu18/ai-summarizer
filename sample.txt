@@ -1,0 +1,12 @@
+Artificial intelligence has moved from research labs into everyday products at
+remarkable speed. Large language models can now write code, answer questions,
+summarize documents, and hold natural conversations. Companies across every
+industry — banking, healthcare, retail, and education — are racing to adopt
+these tools to cut costs and build new features. This has created strong demand
+for people who know how to build applications on top of AI models, even if they
+did not train the models themselves. The most valuable skill for a newcomer is
+not deep mathematics, but the practical ability to connect an AI model to a real
+product: calling the API, designing good prompts, handling errors, and shipping
+something that real users can rely on. Those who can demonstrate this with a
+portfolio of working projects are finding jobs quickly, because employers can
+see exactly what they are capable of building.
